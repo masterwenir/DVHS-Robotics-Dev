@@ -1,0 +1,5 @@
+Creating cold package with LemLib,libc,liblvgl,libm,libpros [31;01m[ERRORS][0m
+/opt/homebrew/opt/arm-none-eabi-binutils/bin/arm-none-eabi-ld: cannot find -lstdc++: No such file or directory
+/opt/homebrew/opt/arm-none-eabi-binutils/bin/arm-none-eabi-ld: cannot find -lstdc++: No such file or directory
+collect2: error: ld returned 1 exit status
+make: *** [bin/cold.package.elf] Error 1
